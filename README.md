@@ -40,7 +40,21 @@
 
 ## التثبيت
 
-محتاج جهاز عليه Ubuntu 24.04. أمر التثبيت هينزل هنا مع أول إصدار. اللي معاه دعوة للتجربة الخاصة هيوصله الأمر وكود خاص بيه.
+محتاج جهاز عليه **Ubuntu 24.04** ونت، و4 جيجا رام على الأقل (8 أريح)، و20 جيجا فاضية. افتح شاشة الأوامر (`Ctrl + Alt + T`) والصق:
+
+<div dir="ltr">
+
+```bash
+wget -nv -O - https://raw.githubusercontent.com/odysseus-erp/odysseus-erp/main/get.sh | sudo bash
+```
+
+</div>
+
+بيعرض عليك الخطة ومايعملش حاجة غير لما تكتب `yes`. بياخد من 5 لـ15 دقيقة حسب النت، وفي الآخر بيطلّع لينك تفتحه في المتصفح وتجهّز شركتك.
+
+المشروع لسه في تجربة خاصة، فهيسألك على **كود التحميل** اللي وصلك مع الدعوة. الصقه بـ `Ctrl + Shift + V` واضغط Enter. مش هيظهر على الشاشة، وده طبيعي.
+
+**التحديث:** `sudo odysseus update`، وبيقولك ايه الجديد الأول.
 
 ## تابع المشروع
 
@@ -56,4 +70,4 @@
 
 Sales, stock with serial numbers, purchasing and landed cost, repairs, cash and ledgers, staff and payroll, and an Android app. Ask in plain Arabic; the AI prepares the work, the server does the arithmetic, and anything that moves money or goods is reviewed by a person before it is recorded. It runs on your own Ubuntu machine, with a local model, an API key or your own subscription.
 
-**Status:** private trial before the first public release. This page introduces the project; the source code is not published here yet.
+**Status:** private trial before the first public release. The installer above (Ubuntu 24.04) asks for the download code that comes with an invitation; the source code is not published here yet.
